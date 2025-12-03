@@ -1,0 +1,17 @@
+{
+  "name": "gitautopull",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "FQO3",
+  "license": "ISC",
+  "description": "自动拉取github仓库代码（依据webhook）",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "crypto": "^1.0.1",
+    "express": "^5.2.1"
+  }
+}
